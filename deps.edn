@@ -15,8 +15,8 @@
  ;; macOS host before it emits code, and the headless tests (`jolt -M:test`) run
  ;; on Linux CI, where no Objective-C runtime exists.
  :deps {jolt-lang/glimmer {:git/url "https://github.com/jolt-lang/glimmer"
-                           :git/tag "v0.2.2"
-                           :git/sha "3fd4035693da0547d44780f719c998671e44a7bf"}}
+                           :git/tag "v0.2.3"
+                           :git/sha "d5e1a3933a4fb2a67c9027f482132a53fda7eeed"}}
 
  ;; hiccup is test-only: the backend writes Pango markup itself, and a
  ;; generative test (test.check) compares that output with hiccup's.
